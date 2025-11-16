@@ -1,0 +1,224 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 14 Pro",
+      "brand": "Apple",
+      "color": "Black",
+      "category": "Smartphone",
+      "price": 15000000,
+      "likes": 0,
+      "rating": 4.8,
+      "image": "https://via.placeholder.com/150?text=iPhone+14+Pro"
+    },
+    {
+      "id": 2,
+      "title": "Galaxy S23",
+      "brand": "Samsung",
+      "color": "White",
+      "category": "Smartphone",
+      "price": 12000000,
+      "likes": 0,
+      "rating": 4.5,
+      "image": "https://via.placeholder.com/150?text=Galaxy+S23"
+    },
+    {
+      "id": 3,
+      "title": "MacBook Pro 16\"",
+      "brand": "Apple",
+      "color": "Silver",
+      "category": "Laptop",
+      "price": 35000000,
+      "likes": 0,
+      "rating": 4.9,
+      "image": "https://via.placeholder.com/150?text=MacBook+Pro+16"
+    },
+    {
+      "id": 4,
+      "title": "Dell XPS 13",
+      "brand": "Dell",
+      "color": "Silver",
+      "category": "Laptop",
+      "price": 28000000,
+      "likes": 0,
+      "rating": 4.6,
+      "image": "https://via.placeholder.com/150?text=Dell+XPS+13"
+    },
+    {
+      "id": 5,
+      "title": "iPad Pro",
+      "brand": "Apple",
+      "color": "Gray",
+      "category": "Tablet",
+      "price": 18000000,
+      "likes": 0,
+      "rating": 4.7,
+      "image": "https://via.placeholder.com/150?text=iPad+Pro"
+    },
+    {
+      "id": 6,
+      "title": "Galaxy Tab S8",
+      "brand": "Samsung",
+      "color": "Black",
+      "category": "Tablet",
+      "price": 15000000,
+      "likes": 0,
+      "rating": 4.5,
+      "image": "https://via.placeholder.com/150?text=Galaxy+Tab+S8"
+    },
+    {
+      "id": 7,
+      "title": "Sony WH-1000XM5",
+      "brand": "Sony",
+      "color": "Black",
+      "category": "Headphones",
+      "price": 3500000,
+      "likes": 0,
+      "rating": 4.8,
+      "image": "https://via.placeholder.com/150?text=Sony+WH-1000XM5"
+    },
+    {
+      "id": 8,
+      "title": "Bose 700",
+      "brand": "Bose",
+      "color": "White",
+      "category": "Headphones",
+      "price": 4000000,
+      "likes": 0,
+      "rating": 4.7,
+      "image": "https://via.placeholder.com/150?text=Bose+700"
+    },
+    {
+      "id": 9,
+      "title": "Canon EOS R6",
+      "brand": "Canon",
+      "color": "Black",
+      "category": "Camera",
+      "price": 22000000,
+      "likes": 0,
+      "rating": 4.9,
+      "image": "https://via.placeholder.com/150?text=Canon+EOS+R6"
+    },
+    {
+      "id": 10,
+      "title": "Nikon Z6 II",
+      "brand": "Nikon",
+      "color": "Black",
+      "category": "Camera",
+      "price": 21000000,
+      "likes": 0,
+      "rating": 4.8,
+      "image": "https://via.placeholder.com/150?text=Nikon+Z6+II"
+    },
+    {
+      "id": 11,
+      "title": "Apple Watch Series 9",
+      "brand": "Apple",
+      "color": "Silver",
+      "category": "Smartwatch",
+      "price": 5500000,
+      "likes": 0,
+      "rating": 4.7,
+      "image": "https://via.placeholder.com/150?text=Apple+Watch+9"
+    },
+    {
+      "id": 12,
+      "title": "Galaxy Watch 6",
+      "brand": "Samsung",
+      "color": "Black",
+      "category": "Smartwatch",
+      "price": 5000000,
+      "likes": 0,
+      "rating": 4.6,
+      "image": "https://via.placeholder.com/150?text=Galaxy+Watch+6"
+    },
+    {
+      "id": 13,
+      "title": "PlayStation 5",
+      "brand": "Sony",
+      "color": "White",
+      "category": "Console",
+      "price": 18000000,
+      "likes": 0,
+      "rating": 4.9,
+      "image": "https://via.placeholder.com/150?text=PS5"
+    },
+    {
+      "id": 14,
+      "title": "Xbox Series X",
+      "brand": "Microsoft",
+      "color": "Black",
+      "category": "Console",
+      "price": 17000000,
+      "likes": 0,
+      "rating": 4.8,
+      "image": "https://via.placeholder.com/150?text=Xbox+Series+X"
+    },
+    {
+      "id": 15,
+      "title": "Kindle Paperwhite",
+      "brand": "Amazon",
+      "color": "Black",
+      "category": "E-reader",
+      "price": 1200000,
+      "likes": 0,
+      "rating": 4.7,
+      "image": "https://via.placeholder.com/150?text=Kindle+Paperwhite"
+    },
+    {
+      "id": 16,
+      "title": "Fitbit Charge 5",
+      "brand": "Fitbit",
+      "color": "Gray",
+      "category": "Fitness",
+      "price": 1000000,
+      "likes": 0,
+      "rating": 4.6,
+      "image": "https://via.placeholder.com/150?text=Fitbit+Charge+5"
+    },
+    {
+      "id": 17,
+      "title": "GoPro HERO11",
+      "brand": "GoPro",
+      "color": "Black",
+      "category": "Camera",
+      "price": 4500000,
+      "likes": 0,
+      "rating": 4.8,
+      "image": "https://via.placeholder.com/150?text=GoPro+HERO11"
+    },
+    {
+      "id": 18,
+      "title": "DJI Mini 3 Pro",
+      "brand": "DJI",
+      "color": "Gray",
+      "category": "Drone",
+      "price": 9000000,
+      "likes": 0,
+      "rating": 4.9,
+      "image": "https://via.placeholder.com/150?text=DJI+Mini+3+Pro"
+    },
+    {
+      "id": 19,
+      "title": "Samsung Galaxy Buds 2",
+      "brand": "Samsung",
+      "color": "White",
+      "category": "Headphones",
+      "price": 900000,
+      "likes": 0,
+      "rating": 4.5,
+      "image": "https://via.placeholder.com/150?text=Galaxy+Buds+2"
+    },
+    {
+      "id": 20,
+      "title": "Apple AirPods Pro 2",
+      "brand": "Apple",
+      "color": "White",
+      "category": "Headphones",
+      "price": 2500000,
+      "likes": 0,
+      "rating": 4.8,
+      "image": "https://via.placeholder.com/150?text=AirPods+Pro+2"
+    }
+  ]
+}
